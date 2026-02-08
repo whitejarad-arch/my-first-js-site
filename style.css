@@ -1,0 +1,30 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif; /* Attribute 1: Font */
+    background-color: #f8f9fa;      /* Attribute 2: Background */
+    margin: 0;
+    padding: 20px;
+}
+
+/* ID Selector */
+#content-wrapper {
+    background: white;
+    padding: 30px;                  /* Attribute 3: Padding */
+    border-radius: 8px;             /* Attribute 4: Border-radius */
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Attribute 5: Shadow */
+}
+
+/* Class Selector */
+.highlight {
+    color: #007bff;
+    font-weight: bold;
+}
+
+img {
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+}
